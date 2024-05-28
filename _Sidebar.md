@@ -1,6 +1,6 @@
 # Contents
-## English tutorial
 * [Home](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki)
+## English tutorial
 * [Getting started](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki/Getting-started)
 * [Data import](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki/Data-import)
 * [Managing race](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki/Managing-race)
