@@ -1,5 +1,0 @@
-* [Home](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki)
-* [Getting started](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki/Getting-started)
-* [Data import](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki/Data-import)
-* [Managing competition](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki/Managing-competiton)
-* [Results export](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki/Results-export)
