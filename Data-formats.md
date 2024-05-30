@@ -1,5 +1,5 @@
 # Data formats
-ARDF manager supports following formats. All files expect UTF-8 encoding
+ARDF manager supports following formats. All files expect UTF-8 encoding. Parameters marked with * are voluntary.
 
 ## 1. Event import / export
 ### JSON
@@ -7,13 +7,24 @@ ARDF manager supports following formats. All files expect UTF-8 encoding
 ## 2. Categories import / export
 Categories with new names will be created, the ones with existing names will be overriden by import.
 ### CSV
+**Category format**
+
+`Name; Gender (0 = woman, 1 = man); Max age; *Length; *Climb; *Order in results ; *Race type (0 = classics, 1 = sprint, 2 = foxoring, 3 = orienteering); Time limit in minutes; Start source (0 = drawn, 1 = start control; 2 = first control); Finish source (0 = finish control, 1 = last control); Number of control points; Control points (see below)`
+
+Control point format (separated by commas)
+
+`SI code # Alias # Type (0 = standard, 1 = beacon, 2 = separator) # *Order # *Points (automatically 1)`
+
+Example line:
+`M20;1;40;4.3;30.0;0;0;120;;;5;31#F1#0#1#1,32#F2#0#2#1,33#F3#0#3#1,34#F4#0#4#1,35#F5#0#5#1`
+
 ### JSON 
 
 ## 3. Competitors import / export
 ### CSV (OCM)
 `SI number; Name; Surname; Category; Gender (0 = woman, 1 = man); Birth year; Club;; Start number; Index / Callsign`
 
-Example import line:
+Example line:
 `200200; John; Test; M20; 1; 2000; AC Prague ;; 2; AAP0004`
 ### JSON
 
