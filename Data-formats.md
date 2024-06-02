@@ -1,8 +1,9 @@
 # Data formats
 ARDF manager supports following formats. All files expect UTF-8 encoding. Parameters marked with * are voluntary.
 
-## 1. Event import / export
-### JSON
+## 1. Race import / export
+### ARDF JSON
+The main format ARDF Manager uses is the ARDF JSON. Because ARDF Manager operates as a single-race manager, it uses only the data in the race property. Please refer to the [specific page](https://github.com/kolskypavel/ARDF-Manager_mobile/wiki/ARDF-JSON) for more information.
 
 ## 2. Categories import / export
 Categories with new names will be created, the ones with existing names will be overriden by import.
@@ -29,4 +30,5 @@ Example line:
 ### JSON
 
 ## 4. Results export
+### CSV
 ### JSON
