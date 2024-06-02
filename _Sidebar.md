@@ -1,5 +1,5 @@
 # Contents
-* [Home](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki)
+* [Home / Domů](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki)
 ## English tutorial
 * [Getting started](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki/Getting-started)
 * [Data formats](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki/Data-formats)
