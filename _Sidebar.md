@@ -7,5 +7,8 @@
 * [Results export](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki/Results-export)
 
 ## Czech tutorial
-
+ * [Začínáme](https://github.com/kolskypavel/ARDF-Manager_mobile/wiki/Za%C4%8D%C3%ADn%C3%A1me)
+ * [Formáty dat](https://github.com/kolskypavel/ARDF-Manager_mobile/wiki/Form%C3%A1ty-dat)
+ * [Správa závodu](https://github.com/kolskypavel/ARDF-Manager_mobile/wiki/Spr%C3%A1va-z%C3%A1vodu)
+ * [Export výsledků](https://github.com/kolskypavel/ARDF-Manager_mobile/wiki/Export-v%C3%BDsledk%C5%AF)
 ## Developer info
