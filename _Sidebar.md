@@ -6,7 +6,7 @@
 * [Managing race](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki/Managing-race)
 * [Results export](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki/Results-export)
 
-## Czech tutorial
+## Český tutoriál
  * [Začínáme](https://github.com/kolskypavel/ARDF-Manager_mobile/wiki/Za%C4%8D%C3%ADn%C3%A1me)
  * [Formáty dat](https://github.com/kolskypavel/ARDF-Manager_mobile/wiki/Form%C3%A1ty-dat)
  * [Správa závodu](https://github.com/kolskypavel/ARDF-Manager_mobile/wiki/Spr%C3%A1va-z%C3%A1vodu)
