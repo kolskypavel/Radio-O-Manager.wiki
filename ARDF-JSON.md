@@ -17,38 +17,49 @@ Json schema is a standard way of describing desired structure of JSON data, whic
   "description": "Data standard for storing ARDF competition data",
   "type": "object",
   "properties": {
-    "event": {
-      "type": "object",
-      "id": "",
-      "properties": {
-        "event_name": {
-          "type": "string"
-        },
-        "event_date_start": {
-          "type": "string",
-          "format": "date-time"
-        },
-        "event_date_end": {
-          "type": "string",
-          "format": "date-time"
-        },
-        "organiser": {
-          "type": "string"
-        },
-        "race": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "id": " ",
-            "properties": {
-              "race_name": {
-                "type": "string"
-              },
-              "race_date": {
-                "type": "string",
-                "format": "date-time"
-              }
-            }
+    "event_name": {
+      "type": "string"
+    },
+    "event_date_start": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Start date of the event"
+    },
+    "event_date_end": {
+      "type": "string",
+      "format": "date-time",
+      "description": "End date of the event"
+    },
+    "organiser": {
+      "type": "string",
+      "description": "Organising body - club / nation etc."
+    },
+    "race": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "id": " ",
+        "description": "One race of the event",
+        "properties": {
+          "race_name": {
+            "type": "string"
+          },
+          "race_datetime_start": {
+            "type": "string",
+            "description": "Time of 00",
+            "format": "date-time"
+          },
+          "race_type": {
+            "type": "integer"
+          },
+          "race_band": {
+            "type": "integer"
+          },
+          "race_level": {
+            "type": "integer"
+          },
+          "race_time_limit": {
+            "type": "integer"
           }
         }
       }
