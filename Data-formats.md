@@ -23,10 +23,20 @@ Example line:
 
 ## 3. Competitors import / export
 ### CSV (OCM)
+**Competitor data**
+
 `SI number; Name; Surname; Category; Gender (0 = woman, 1 = man); Birth year; Club;; Start number; Index / Callsign`
 
 Example line:
 `200200; John; Test; M20; 1; 2000; AC Prague ;; 2; AAP0004`
+
+**Competitor starts**
+
+`Start number;Surname;Name;Category; Relative start in minutes (from start of category); Real time start in hh:mm:ss; Index;;Club;SI number`
+
+Example line:
+`1; Test;John; M20; 20:00; 16:20; AAP0004;; AC Prague ;200200`
+
 ### JSON
 
 ## 4. Results export
