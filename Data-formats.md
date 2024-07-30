@@ -32,10 +32,10 @@ Example line:
 
 **Competitor starts**
 
-`Start number;Surname;Name;Category; Relative start in minutes (from start of category); Real time start in hh:mm:ss; Index;;Club;SI number`
+`Start number;Surname;Name;Category;; Real time start in hh:mm:ss; Index;;Club;SI number`
 
 Example line:
-`1; Test;John; M20; 20:00; 16:20; AAP0004;; AC Prague ;200200`
+`1; Test;John; M20;; 16:20; AAP0004;; AC Prague ;200200`
 
 ### JSON
 
