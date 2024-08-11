@@ -44,3 +44,10 @@ Example line (start 00 = 16:00):
 ## 4. Results export
 ### CSV
 ### JSON
+
+## 5. Readout data export
+In case the punching data will be further processed, the following CSV format is used. Last two fields are repeated for every control point:
+
+`SI number; Check time; Start time; Finish time; Number of control points; SI code; Time in hh:mm:ss`
+
+Example line: `12345; 10:25:23; 10:30:00; 10:55:22; 3; 31; 10:35:22 ;32; 10:43:19; 36; 10:49:59`
