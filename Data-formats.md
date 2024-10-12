@@ -12,12 +12,12 @@ Categories with new names will be created, the ones with existing names will be 
 
 `Name; Gender (0 = woman, 1 = man); Max age; *Length; *Climb; *Order in results ; *Race type (0 = classics, 1 = sprint, 2 = foxoring, 3 = orienteering); Time limit in minutes; Start source (0 = drawn, 1 = start control; 2 = first control); Finish source (0 = finish control, 1 = last control); Number of control points; Control points (see below)`
 
-Control point format (separated by commas)
+Control point format (separated by spaces)
 
-`SI code # Alias # Type (0 = standard, 1 = beacon, 2 = separator) # *Order # *Points (automatically 1)`
+`SI code[!/B] - ! for separator, B for beacon` - example `31 32 33B` or `31 32 33! 41 42 99B`
 
 Example line:
-`M20;1;40;4.3;30.0;0;0;120;;;5;31#F1#0#1#1,32#F2#0#2#1,33#F3#0#3#1,34#F4#0#4#1,35#F5#0#5#1`
+`M20;1;40;4.3;30.0;0;0;120;;;5;31 32 33 34 35 99B`
 
 ### JSON 
 
