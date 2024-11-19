@@ -19,7 +19,6 @@ Control point format (separated by spaces)
 Example line:
 `M20;1;40;4.3;30.0;0;0;120;;;5;31 32 33 34 35 99B`
 
-### JSON 
 
 ## 3. Competitors import / export
 ### CSV
@@ -39,11 +38,28 @@ Either the relative start time or real start time must be entered, otherwise the
 Example line (start 00 = 16:00):
 `1; Test;John; M20; 20:00 ; 16:20; AAP0004;; AC Prague ; 200200`
 
-### JSON
-
 ## 4. Results export
+//UNDER CONSTRUCTION 
 ### CSV
-### JSON
+Each row is either a category header, or a competitor result. This is specified by the first column. The structure is following:
+
+* Header Category 1
+* Result in cat 1
+* Result in cat 1
+* Header Category 2
+* Result in cat 2
+* Result in cat 2
+
+... and so on
+
+#### Category header
+`H [for header];Category name;Limit;Band;;`
+
+#### Result
+`R [Result];Category name;Place/Status if not OK;`
+
+Example file:
+
 
 ## 5. Readout data export
 In case the punching data will be further processed, the following CSV format is used. Last two fields are repeated for every control point:
