@@ -24,25 +24,26 @@ Example line:
 ### CSV
 **Competitor data**
 
-`SI number*; Name; Surname; Category*; Gender (0 = woman, 1 = man); Birth year*; Club*;  Relative start time in mm:ss (FROM START 00)* ; Start number; Index / Callsign*`
+`SI number*; First name; Last name; Category*; Gender (0 = woman, 1 = man); Birth year*; Club*;  Relative start time in mm:ss (FROM START 00)* ; Start number; Index*`
 
 Example line:
 `200200; John; Test; M20; 1; 2000; AC Prague ; 35:00; 2; AAP0004`
 
 **Competitor starts**
 
-`Start number; Surname; Name; Category; Relative start time in mm:ss (FROM START 00) *; Real start time in hh:mm:ss*; Index; ;Club; SI number`
+`Start number; Relative start time in mm:ss (FROM START 00); SI number*`
 
-Either the relative start time or real start time must be entered, otherwise the line is invalid. The competitors are matched by their start numbers.
+The competitors are matched by their start numbers. The SI number gets overriden when entered (if not duplicate).
 
-Example line (start 00 = 16:00):
-`1; Test;John; M20; 20:00 ; 16:20; AAP0004;; AC Prague ; 200200`
+Example line:
+`2; 20:00; 200200`
 
 ## 4. Results export
-//UNDER CONSTRUCTION 
-### CSV
-Each row is either a category header, or a competitor result. This is specified by the first column. The structure is following:
 
+### CSV
+First row is race header, then each next row is either a category header, or a competitor result - specified by the first column. The structure is following:
+
+* Race header
 * Header Category 1
 * Result in cat 1
 * Result in cat 1
@@ -52,13 +53,58 @@ Each row is either a category header, or a competitor result. This is specified 
 
 ... and so on
 
+#### Race header
+`RH (race header); Race name; Start datetime 00; Race type; Race level; Race band; Race time limit `
+
+The start time 00 is in the [ISO 8601](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html) Localdate time format (ex. 2011-12-03T10:15:30).
+
+Race type can be one of the following:
+ * CLASSIC
+ * SPRINT
+ * FOXORING
+ * LONG
+ * ORIENTEERING
+
+Race band can be one of the following
+ * M2
+ * M80
+ * COMBINED
+
 #### Category header
-`H [for header];Category name;Limit;Band;;`
+`CH (category header); Category name; Limit; Band; Length; Climb; Control point string (see below)`
+
+The control point string uses aliases if available, otherwise SI codes separated by spaces. Example: `1 2 3 4 5`
 
 #### Result
-`R [Result];Category name;Place/Status if not OK;`
+`R (result header); Category name; Place; Result status; Last name; First name; Start number; Index; Club name; Run time; Number of control points found; Punches (see bellow)`
 
-Example file:
+The run time format used is `MM:ss` (ex.`99:20` or `122:41`). 
+
+Result status can be one of the following:
+ * OK - valid
+ * MP - misspunched (used in orienteering)
+ * DNS - did not start
+ * DNF - did not finish
+ * NR - no ranking (less than 2 controls on classics)
+ * OVT - overtime
+ * UNF - unofficial (not counted into official results)
+
+**Punches specification**
+
+`Alias (or code), Split time, Punch status`
+
+Punches include finish punch as a last punch, with an alias `F`. The split time format used is `MM:ss` (ex.`99:20` or `122:41`). Each punch sequence is separated by a hashtag (`#`).
+
+Punch status can be one of the following:
+
+ * OK - valid
+ * MP - misspunch (used in orienteering / beacon was not last control point)
+ * DP - duplicate punch
+ * AD - additional punch (unknown SI code)
+                         
+Example string: `1,09:22,OK#3,04:21,OK#3,00:02,DP#B,4:44,OK#F,00:10,OK`
+
+#### Results file example
 
 
 ## 5. Readout data export
