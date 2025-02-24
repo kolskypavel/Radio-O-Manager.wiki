@@ -129,6 +129,7 @@ Result status can be one of the following:
  * MP - misspunched (used in orienteering)
  * DNS - did not start
  * DNF - did not finish
+ * DSQ - disqualified
  * NR - no ranking (less than 2 controls on classics)
  * OVT - overtime
  * UNF - unofficial (not counted into official results)
