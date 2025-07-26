@@ -35,7 +35,7 @@ Only the SI codes are entered. The aliases are managed separately in the alias e
 
 **Category file example**
 ```
-M20;1;39;9.3;30.0;0;1;;;;;;31 32 33 34 35 99B
+M20;1;39;9.3;30.0;0;1;;;;31 32 33 34 35 99B
 W20;0;34;3.0;20.0;1;0;SPRINT;30;M80;31 32 36! 41 42 43 99B
 ```
 
