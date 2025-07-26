@@ -10,7 +10,7 @@ Categories with new names will be created, the ones with existing names will be 
 ### CSV
 **Category format**
 
-`Name; Gender (0 = woman, 1 = man); Max age; *Length; *Climb; *Order in results ; Follow race presets (0 = false, 1 = true); * Category race type ; *Category time limit in minutes; *Category band; *Category start time source; *Category finish time source ; Number of control points; Control points (see below)`
+`Name; Gender (0 = woman, 1 = man); Max age; *Length; *Climb; *Order in results ; Follow race presets (0 = false, 1 = true); * Category race type ; *Category time limit in minutes; *Category band; Number of control points; Control points (see below)`
 
 If follow race presets is set to 1 (true), than any of the category specific fields is ignored. If any of the fields is left blank, the preset of the race is used instead.
 
@@ -21,15 +21,6 @@ Race type can be one of the following:
  * LONG
  * ORIENTEERING
 
-Start time source can be one of the following:
- * DRAWN_TIME - time from the start list
- * START_CONTROL - time from the start SI control
- * FIRST_CONTROL - time from the first control point
-
-Finish time source can be one of the following:
- * FINISH_CONTROL - time from the finish SI control
- * LAST_CONTROL - time from the last control point
-
 **Control point format** (separated by spaces)
 
 `SI code[!/B] - ! for separator, B for beacon` - example `31 32 33B` or `31 32 33! 41 42 99B`
@@ -39,7 +30,7 @@ Only the SI codes are entered. The aliases are managed separately in the alias e
 **Category file example**
 ```
 M20;1;39;9.3;30.0;0;1;;;;;6;31 32 33 34 35 99B
-W20;0;34;3.0;20.0;1;0;SPRINT;30;DRAWN_TIME;FINISH_CONTROL;7;31 32 36! 41 42 43 99B
+W20;0;34;3.0;20.0;1;0;SPRINT;30;7;31 32 36! 41 42 43 99B
 ```
 
 ## 3. Competitors import / export
