@@ -43,17 +43,17 @@ W20;0;34;3.0;20.0;1;0;SPRINT;30;M80;31 32 36! 41 42 43 99B
 ### CSV
 **Competitor data**
 
-`*SI number; Start number; First name; Last name; *Category; Gender (0 = woman, 1 = man); *Birth year; *Club; *Index; *Relative start time `
+`*SI number; Start number; First name; Last name; *Category; Gender (0 = woman, 1 = man); *Birth year; *Club; *Index; *Relative start time; *Rent SI (0 = false, 1 = true)`
 
 The relative start time format used is `MM:ss` (ex.`99:20` or `122:41`) from start 00.
 
 **Example competitor file**
 ```
-200200;1;John;Test;M20;1;2000;AC Prague;AAP0004;35:00 
-140201;2;Alice;Brown;W21;0;1995;Berlin Runners;BRR9555;40:00
-220202;3;Mark;Smith;M35;1;1988;Helsinki Foxes;HLO8806;35:00
-4003;4;Emily;Johnson;W18;0;2005;AC Prague;AAP0557;40:00
-15504;5;Daniel;Lee;M45;1;1978;Helsinki Foxes;HLO7808;45:00
+200200;1;John;Test;M20;1;2000;AC Prague;AAP0004;35:00;0 
+140201;2;Alice;Brown;W21;0;1995;Berlin Runners;BRR9555;40:00;1
+220202;3;Mark;Smith;M35;1;1988;Helsinki Foxes;HLO8806;35:00;1
+4003;4;Emily;Johnson;W18;0;2005;;;40:00;0
+15504;5;Daniel;Lee;M45;1;1978;Helsinki Foxes;HLO7808;45:00;0
 ```
 
 **Competitor starts**
