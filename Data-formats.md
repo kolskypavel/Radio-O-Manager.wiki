@@ -10,7 +10,7 @@ Categories with new names will be created, the ones with existing names will be 
 ### CSV
 **Category format**
 
-`Name; Gender (0 = woman, 1 = man); Max age; *Length; *Climb; *Order in results ; Follow race presets (0 = false, 1 = true); * Category race type ; *Category time limit in minutes; *Category band; Control points (see below)`
+`Name; Gender (0 = woman, 1 = man); Max age; *Length; *Climb ; Follow race presets (0 = false, 1 = true); * Category race type ; *Category time limit in minutes; *Category band; Control points (see below)`
 
 If follow race presets is set to 1 (true), than any of the category specific fields is ignored. If any of the fields is left blank, the preset of the race is used instead.
 
@@ -35,8 +35,8 @@ Only the SI codes are entered. The aliases are managed separately in the alias e
 
 **Category file example**
 ```
-M20;1;39;9.3;30.0;0;1;;;;31 32 33 34 35 99B
-W20;0;34;3.0;20.0;1;0;SPRINT;30;M80;31 32 36! 41 42 43 99B
+M20;1;39;9.3;30.0;1;;;;31 32 33 34 35 99B
+W20;0;34;3.0;20.0;0;SPRINT;30;M80;31 32 36! 41 42 43 99B
 ```
 
 ## 3. Competitors import / export
