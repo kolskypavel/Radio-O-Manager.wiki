@@ -4,6 +4,9 @@
 * [Getting started](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki/Getting-started)
 * [Data formats](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki/Data-formats)
 * [Managing race](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki/Managing-race)
+* [Categories](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki/Categories)
+* [Competitors](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki/Competitors)
+* [Readouts](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki/Readouts)
 * [Results export](https://github.com/kolskypavel/ARDF-Manager-kotlin/wiki/Results-export)
 
 ## Český tutoriál
