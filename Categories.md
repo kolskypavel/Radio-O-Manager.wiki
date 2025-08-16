@@ -29,6 +29,7 @@ Categories with the same names **will be overriden with the data from the file!*
 
 ## Creating standard categories
 ARDF Manager supports creating the categories based on predefined rules. Currently supported presets are IARU categories and Czech categories. Simply click on the "Create standard categories" in menu and select the required preset, categories will then be created automatically.
+
 <img width="430" height="227" alt="wiki_categories_03" src="https://github.com/user-attachments/assets/9df60d52-16f4-4570-a3db-c79895a9175f" />
 <img width="397" height="235" alt="wiki_categories_04" src="https://github.com/user-attachments/assets/6a9a3272-9ea7-45f7-a92b-3168bc0de96e" />
 
