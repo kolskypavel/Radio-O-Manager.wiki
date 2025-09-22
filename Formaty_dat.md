@@ -122,7 +122,7 @@ Příklad: `1 2 3 4 5 MB`, `R1 R2 R3 R4 R5 BB` (aliasy) nebo `31 32 33 34! 41 42
 Formát času běhu: `MM:ss` (např. `99:20`).
 
 Stav výsledku:
- * OK – platný
+ * OK – validní
  * MP – chybné ražení (pro OB)
  * DNS – nestartoval
  * DNF – nedokončil
