@@ -2,6 +2,17 @@
 Results overview shows all results in a race, grouped by category. The order of categories can be modified in the category fragment.
 Results, which have been modified (or created manually), are labeled with a `*`.
 
+If no place is diplayed, a competitor has a different result status than valid (either set automatically, or manually). Result status can be one of following:
+
+* OK - valid
+* MP - misspunched (used in orienteering)
+* DNS - did not start
+* DNF - did not finish
+* DSQ - disqualified
+* NR - no ranking (less than 2 controls on classics)
+* OVT - overtime
+* UNF - unofficial (not counted into official results)
+
 ## Results export
 Results can be exported using the results export dialog. After selecting the desired format, simply click on the export button and then select the destination and name of the file.
 
