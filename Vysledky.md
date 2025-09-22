@@ -2,6 +2,17 @@
 Přehled výsledků zobrazuje všechny výsledky v závodě, seskupené podle kategorií. Pořadí kategorií lze upravit v části kategorie.  
 Výsledky, které byly upraveny (nebo vytvořeny ručně), jsou označeny `*`.
 
+Pokud u závodníka není zobrazeno místo, závodník má jiný status než validní (nastaveno buď automaticky, nebo manuálně). Status může být jeden z následujících:
+
+* OK – validní
+* MP – chybné ražení (pro OB)
+* DNS – nestartoval
+* DNF – nedokončil
+* DSQ – diskvalifikován
+* NR – nehodnocen (méně než 2 kontroly u klasiky)
+* OVT – překročení limitu
+* UNF – neoficiální (nezapočítává se do oficiálních výsledků)
+
 ## Export výsledků
 Výsledky lze exportovat pomocí dialogu pro export výsledků. Po výběru požadovaného formátu stačí kliknout na tlačítko exportu a poté vybrat cílové umístění a název souboru.
 
