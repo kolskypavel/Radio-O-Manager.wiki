@@ -43,7 +43,7 @@ W20;0;34;3.0;20.0;0;SPRINT;30;M80;31 32 36! 41 42 43 99B
 ### CSV  
 **Data závodníků**
 
-`*SI čip; Startovní číslo; Jméno; Příjmení; *Kategorie; Pohlaví (0 = žena, 1 = muž); *Rok narození; *Klub; *Index; *Relativní startovní čas; *Půjčení SI (0 = ne, 1 = ano)`
+`*SI čip; *Startovní číslo; Jméno; Příjmení; *Kategorie; Pohlaví (0 = žena, 1 = muž); *Rok narození; *Klub; *Index; *Relativní startovní čas; *Půjčení SI (0 = ne, 1 = ano)`
 
 Formát relativního startovního času je `MM:ss` (např. `99:20` nebo `122:41`) od času 00.
 
