@@ -43,7 +43,7 @@ W20;0;34;3.0;20.0;0;SPRINT;30;M80;31 32 36! 41 42 43 99B
 ### CSV
 **Competitor data**
 
-`*SI number; Start number; First name; Last name; *Category; Gender (0 = woman, 1 = man); *Birth year; *Club; *Index; *Relative start time; *Rent SI (0 = false, 1 = true)`
+`*SI number; *Start number; First name; Last name; *Category; Gender (0 = woman, 1 = man); *Birth year; *Club; *Index; *Relative start time; *Rent SI (0 = false, 1 = true)`
 
 The relative start time format used is `MM:ss` (ex.`99:20` or `122:41`) from start 00.
 
