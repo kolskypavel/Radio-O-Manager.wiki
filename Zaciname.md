@@ -3,7 +3,7 @@
 - Zařízení s Androidem SDK 26 nebo novějším (Android 8.0)
 - Čtečka Sportident BSM 7 / BSM 8  
 - USB na OTG adaptér  
-- Pokud chcete používat tisk vstupenek, budete potřebovat Bluetooth tiskárnu vstupenek (např. podobnou PTP-II)
+- Pokud chcete používat tisk vstupenek, budete potřebovat Bluetooth tiskárnu účtenek (např. podobnou PTP-II)
 
 ## 1. Stažení
 Pro stažení nejnovější verze aplikace ARDF Manager přejděte na [releases](https://github.com/kolskypavel/ARDF-Manager/releases) a stáhněte si nejnovější soubor APK.
