@@ -1,4 +1,4 @@
-##  Welcome to the ARDF Manager wiki!
+##  Welcome to the Radio-O Manager wiki!
 
 ARDF Manager is an open source android application for managing [radioorienteering](https://en.wikipedia.org/wiki/Amateur_radio_direction_finding) and orienteering events.
 
@@ -11,7 +11,7 @@ All issues/bugs/feature requests should be placed in the [issues](https://github
 
 In this Wiki, you should find a basic overview on how to use ARDF manager from installing to managing competitions and exporting results.
 
-## Vítejte na wiki programu ARDF Manager
+## Vítejte na wiki programu Radio-O Manager
 
 ARDF Manager je open source aplikace pro Android pro správu závodů v radiovém orientačním běhu a orientačním běhu.
 
