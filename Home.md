@@ -1,6 +1,6 @@
 ##  Welcome to the ARDF Manager wiki!
 
-ARDF Manager is an open source android application for managing [ARDF](https://en.wikipedia.org/wiki/Amateur_radio_direction_finding) and orienteering events.
+ARDF Manager is an open source android application for managing [radioorienteering](https://en.wikipedia.org/wiki/Amateur_radio_direction_finding) and orienteering events.
 
 The main focus is on three concepts
  - Simplicity - simple UI with all the necessary functions
