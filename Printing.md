@@ -11,5 +11,7 @@ The problem of printers is that each manufacturer uses different codes for its l
 
 ## Tested printers
 - [NETUM Bluetooth Receipt Printer](https://www.amazon.com/NETUM-Wireless-Bluetooth-Restaurant-Compatible/dp/B0854CCF75)
+- [MPTII](https://www.alza.cz/cashino-ptp-ii-dual-bt-d4328346.htm)
+- [PTPII](https://www.prttech.com/products/product/index/cid/24/id/83.html)
 
 Further tests of devices are planned in the future, along with presets for major printers. If printing works with your printer, let us know in the [issues](https://github.com/kolskypavel/ARDF-Manager/issues) and we'll add it to the list. If not, inform us as well and we'll try to provide support for it.
