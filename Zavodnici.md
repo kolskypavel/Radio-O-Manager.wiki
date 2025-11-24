@@ -17,10 +17,5 @@ Povinné údaje jsou jméno, příjmení a unikátní startovní číslo (automa
 ## Import ze souboru
 Import závodníků funguje podobně jako import kategorií, pomocí dialogu pro import dat. Vyber vhodný formát a otevři požadovaný soubor kliknutím na tlačítko Import. Po zobrazení náhledu prvních pěti záznamů a kontrole validity klikni na OK – závodníci se automaticky naimportují. Pokud kategorie uvedená v souboru zatím neexistuje, bude vytvořena.
 
-## Automatické přiřazení kategorií
-Pokud máš závodníky s uvedeným rokem narození, ale bez kategorie (např. po importu), můžeš jim automaticky přiřadit věkovou kategorii. K tomu musí mít kategorie nastavený maximální věk.
-
-Klikni na tlačítko **Automaticky přiřadit kategorie** a otevře se potvrzovací dialog. Ujisti se, že máš správně uvedené pohlaví u závodníků, protože tento krok nelze vrátit zpět. Kliknutím na OK se kategorie přiřadí.
-
 ## Smazání všech závodníků
 Pokud chceš ze závodu smazat všechny závodníky, klikni na příslušnou možnost v menu. Ujisti se, že víš, co děláš – tento krok **nelze vrátit zpět**! Po potvrzení dialogu budou všichni závodníci ze závodu odstraněni.
