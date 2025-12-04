@@ -1,5 +1,5 @@
 # Správa závodu
-ARDF Manager je navržen jako single-race manager, což znamená, že všechna data v jednom závodě jsou nezávislá na ostatních závodech. Mazání a vytváření nových závodníků, kategorií, vyčítání a dalších dat neovlivní žádné jiné závody. To ale znamená, že se data musí importovat zvlášť pro každý závod.
+Radio-O Manager je navržen jako single-race manager, což znamená, že všechna data v jednom závodě jsou nezávislá na ostatních závodech. Mazání a vytváření nových závodníků, kategorií, vyčítání a dalších dat neovlivní žádné jiné závody. To ale znamená, že se data musí importovat zvlášť pro každý závod.
 
 Celkový proces vyhodnocení závodu lze rozdělit do následujících kroků:
 1. Vytvoření závodu
