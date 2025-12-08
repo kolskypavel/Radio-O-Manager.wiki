@@ -4,10 +4,11 @@ This fragment allows quick management of competitors in a race. There are 4 diff
 - Start list
 - On the way
 - Finished 
+- SI rent
 
 Some of the views hide/show certain columns, the finished view is sorted by the readout time, the on the way view is sorted by the drawn start time of the competitor. If a competitor has a drawn time set, the app will automatically calculate his current run time and amount of time left till the end of his time limit. 
 
-<img width="427" height="412" alt="wiki_competitors_00" src="https://github.com/user-attachments/assets/1904f689-45a5-43bb-ba77-f1b74e125b95" />
+<img width="419" height="457" alt="wiki_competitors_00" src="https://github.com/user-attachments/assets/d833b67e-5894-4d35-9c8a-4537f3f5c62e" />
 
 
 ## Manual edit
