@@ -4,10 +4,11 @@ Tento fragment umožňuje rychlou správu závodníků v závodě. Tabulka má �
 - Startovka
 - Na trati
 - V cíli
+- Půjčovna čipů
 
 Některé pohledy skrývají nebo zobrazují určité sloupce. Pohled **V cíli** je seřazen podle času načtení čipu, pohled **Na trati** podle vylosovaného startovního času závodníka. Pokud má závodník nastavený vylosovaný čas, aplikace automaticky vypočítá aktuální čas běhu a zbývající čas do konce jeho časového limitu.
 
-<img width="427" height="412" alt="wiki_competitors_00" src="https://github.com/user-attachments/assets/1904f689-45a5-43bb-ba77-f1b74e125b95" />
+<img width="419" height="457" alt="wiki_competitors_00" src="https://github.com/user-attachments/assets/d833b67e-5894-4d35-9c8a-4537f3f5c62e" />
 
 ## Ruční úprava
 Povinné údaje jsou jméno, příjmení a unikátní startovní číslo (automaticky se přiřadí, pokud není nastaveno). SI čip není nutné zadávat, ale pokud je uveden, musí být jedinečný. Pokud je připojena čtečka SI čipů a čip byl načten, jeho číslo lze automaticky vložit kliknutím na ikonu na konci řádku.
