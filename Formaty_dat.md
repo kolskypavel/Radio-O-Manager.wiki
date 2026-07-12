@@ -1,9 +1,9 @@
 # Formáty dat
-ARDF Manager podporuje následující formáty. Všechny soubory očekávají kódování UTF-8. Parametry označené `*` jsou nepovinné. Ve skutečných souborech nejsou mezery za středníky – zde jsou použity pouze pro přehlednost dokumentace.
+Radio-o Manager podporuje následující formáty. Všechny soubory očekávají kódování UTF-8. Parametry označené `*` jsou nepovinné. Ve skutečných souborech nejsou mezery za středníky – zde jsou použity pouze pro přehlednost dokumentace.
 
 ## 1. Import / export závodu
 ### ARDF JSON
-Hlavní formát, který ARDF Manager používá, je ARDF JSON. Protože ARDF Manager funguje v rámci jednoho závodu, používá pouze data v poli `race`. Podrobnosti najdete na [specifické stránce](https://github.com/kolskypavel/ARDF-Manager_mobile/wiki/ARDF-JSON).
+Hlavní formát, který Radio-o Manager používá, je ARDF JSON. Protože Radio-o Manager funguje v rámci jednoho závodu, používá pouze data v poli `race`. Podrobnosti najdete na [specifické stránce](https://github.com/AROB-CR/radio-o-standards/tree/main/ardf-json).
 
 ## 2. Import / export kategorií
 Kategorie s novými názvy budou vytvořeny, stávající budou při importu přepsány.
