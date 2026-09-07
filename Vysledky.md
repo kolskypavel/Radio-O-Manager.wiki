@@ -24,11 +24,12 @@ Surová data z vyčítání se používají pro manuální zpracování dat z č
 ## Výsledková služba
 Výsledková služba průběžně odesílá výsledky do online služby pro zveřejnění. Výsledek musí být spojen s daným závodníkem, aby mohl být odeslán do výsledkové služby. Pro použití ROBis je třeba nastavit Race API klíč v závodě. Pokud je výsledková služba zapnuta, ikona zezelená.
 
-Vyberte příslušný typ a aktivujte výsledkovou službu. Každých X sekund se všechny neodeslané výsledky odešlou na server a případné chyby se zobrazí. Tlačítko `Odeslat výsledky znovu` automaticky odešle všechny výsledky v závodě znovu.
+Vyberte příslušný typ a aktivujte výsledkovou službu. Každých X sekund se všechny neodeslané výsledky odešlou na server a případné chyby se zobrazí. Tlačítko `Odeslat výsledky znovu` automaticky odešle všechny výsledky v závodě znovu. U podporovaných služeb lze manuálně nahrát startovky či konečné výsledky pomocí daných tlačítek. 
 
-Pokud chcete použít jinou službu, kterou zatím program nepodporuje, otevřete příslušný [issue](https://github.com/kolskypavel/ARDF-Manager/issues) (nebo ještě lépe - implementujte v kódu a otevřete pull request :D).
+<img width="390" height="608" alt="wiki_results_03_cz" src="https://github.com/user-attachments/assets/9a2e3b2b-0481-46f6-81a1-08b38422c9e4" />
 
-<img width="404" height="456" alt="wiki_results_03" src="https://github.com/user-attachments/assets/50714abf-0431-4c9b-ab3e-ede1162a1e2b" />
+Pokud chcete použít jinou službu, kterou zatím program nepodporuje, otevřete příslušný [issue](https://github.com/kolskypavel/Radio-O-Manager/issues) (nebo ještě lépe - implementujte v kódu a otevřete pull request :D).
+
 
 ## Tisk výsledků
 Pokud je tisk nastaven a tiskárna připojena, lze výsledky závodu vytisknout pomocí ikony tiskárny. Více informací o tisku najdete [zde](https://github.com/kolskypavel/ARDF-Manager/wiki/Tisk).
