@@ -26,11 +26,11 @@ The SI card data format is used for manual processing of the SI data. Its specif
 ## Result service
 Result service continuously sends results to an online service for publishment. A result needs to be matched to the competitor to be send to the result service. For using ROBis, the Race API key must be set in a race. If a result service is enabled, the icon turns green.
 
-Select the appropriate type and then enable the result service. Every X seconds, all unsent results will get sent to the server and any errors will be displayed. The `Send results again` button automatically resends all the results in a race. 
+Select the appropriate type and then enable the result service. Every X seconds, all unsent results will get sent to the server and any errors will be displayed. The `Send results again` button automatically resends all the results in a race. For supported result services you can also manually trigger the `Upload startlist` and `Upload final results` buttons.
 
 If you want to use a different service, for which there is no support yet, open an appropriate [issue](https://github.com/kolskypavel/ARDF-Manager/issues) (or even better - write it in code and open a pull request :D).
 
-<img width="404" height="456" alt="wiki_results_03" src="https://github.com/user-attachments/assets/50714abf-0431-4c9b-ab3e-ede1162a1e2b" />
+<img width="415" height="671" alt="wiki_results_03" src="https://github.com/user-attachments/assets/119789a8-1744-4b9a-873d-6432965cfcae" />
 
 
 ## Results printing
