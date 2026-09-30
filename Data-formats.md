@@ -35,8 +35,8 @@ Only the SI codes are entered. The aliases are managed separately in the alias e
 
 **Category file example**
 ```
-M20;1;39;9.3;30.0;1;;;;31 32 33 34 35 99B
-W20;0;34;3.0;20.0;0;SPRINT;30;M80;31 32 36! 41 42 43 99B
+M20;1;39;9300;30;1;;;;31 32 33 34 35 99B
+W20;0;34;3000;20;0;SPRINT;30;M80;31 32 36! 41 42 43 99B
 ```
 
 ## 3. Competitors import / export
@@ -149,10 +149,10 @@ Example string: `1,09:22,OK#3,04:21,OK#3,00:02,DP#B,4:44,OK#F,00:10,OK`
 #### Results file example
 ``` 
 RH;City Marathon;2024-12-01T08:30:00;CLASSIC;NATIONAL;M2;240
-CH;Men's Elite;ORIENTEERING;120;M2;10.5;500;1 2 3 4 5 6 7 8
+CH;Men's Elite;ORIENTEERING;120;M2;10500;500;1 2 3 4 5 6 7 8
 R;Men's Elite;1;OK;Novák;Petr;101;CZE123;Running Club;55:20;9;1,05:30,OK#2,10:40,OK#3,15:00,OK#4,20:15,OK#5,25:40,OK#6,30:50,OK#7,40:10,OK#8,50:20,OK#F,55:20,OK
 R;Men's Elite;2;MP;Dvořák;Jan;102;CZE124;Fast Track;58:10;8;1,05:40,OK#2,11:00,OK#3,15:50,OK#4,21:10,OK#5,26:40,OK#8,32:00,MP#7,41:30,MP#8,51:50,OK#F,58:10,OK
-CH;Women's Elite;CLASSIC;120;M2;10.5km;500m;1 2 3 4 5 6 7 BB
+CH;Women's Elite;CLASSIC;120;M2;10500;500;1 2 3 4 5 6 7 BB
 R;Women's Elite;1;OK;Krejčí;Anna;201;CZE223;Trail Runners;60:50;9;1,06:20,OK#2,12:30,OK#3,17:10,OK#4,23:20,OK#5,29:40,OK#6,35:50,OK#7,45:10,OK#8,56:20,OK#F,60:50,OK 
 
 ```
