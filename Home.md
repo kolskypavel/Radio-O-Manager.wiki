@@ -7,7 +7,7 @@ The main focus is on three concepts
  - Flexibility - multiple file formats / race types supported
  - Scalability - new features should be easy to add
 
-All issues/bugs/feature requests should be placed in the [issues](https://github.com/kolskypavel/Radio-O Manager/issues) section.
+All issues/bugs/feature requests should be placed in the [issues](https://github.com/kolskypavel/Radio-O-Manager/issues) section.
 
 In this Wiki, you should find a basic overview on how to use Radio-O Manager from installing to managing competitions and exporting results.
 
@@ -20,6 +20,6 @@ Hlavní důraz je kladen na tři koncepty
 - Flexibilita - podporováno více formátů souborů / typů závodů 
 - Škálovatelnost - návrh umožňuje jednoduché přidávání funkcionalit
 
-Všechny problémy/chyby/žádosti o funkce prosím umisťujte do sekce [issues](https://github.com/kolskypavel/Radio-O Manager/issues).
+Všechny problémy/chyby/žádosti o funkce prosím umisťujte do sekce [issues](https://github.com/kolskypavel/Radio-O-Manager/issues).
 
 V této wiki byste měli najít základní přehled o tom, jak používat Radio-O Manager od instalace po správu soutěží a export výsledků.
